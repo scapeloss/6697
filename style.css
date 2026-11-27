@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: light;
+  --ink: #171717;
+  --muted: #777;
+  --line: #e6e6e6;
+  --paper: #fff;
+}
+body {
+  margin: 0; min-height: 100vh; background: var(--paper); color: var(--ink);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+.page { width: min(100% - 36px, 460px); margin: 0 auto; padding: 58px 0 30px; }
+.identity { text-align: center; }
+.emblem {
+  width: 76px; height: 76px; margin: 0 auto 25px; border: 1px solid #222;
+  border-radius: 50%; display: grid; place-items: center;
+}
+.emblem svg { width: 43px; height: 43px; fill: none; stroke: #171717; stroke-width: 2; stroke-linecap: round; }
+.eyebrow { font-size: 10px; letter-spacing: .22em; color: var(--muted); font-weight: 700; }
+h1 { font-size: clamp(22px, 6vw, 29px); line-height: 1.18; letter-spacing: .035em; margin: 12px 0 8px; }
+h1 span { white-space: nowrap; }
+.subtitle { margin: 0; color: var(--muted); font-size: 14px; }
+.links { display: grid; gap: 12px; margin-top: 38px; }
+.social-link {
+  display: flex; align-items: center; gap: 15px; min-height: 70px; padding: 13px 16px;
+  border: 1px solid var(--line); border-radius: 13px; color: var(--ink);
+  text-decoration: none; transition: border-color .18s ease, transform .18s ease, background .18s ease;
+}
+.social-link:hover { border-color: #999; background: #fafafa; transform: translateY(-1px); }
+.social-icon { width: 34px; text-align: center; font-size: 24px; font-weight: 500; }
+.social-link strong, .social-link small { display: block; }
+.social-link strong { font-size: 15px; }
+.social-link small { color: var(--muted); font-size: 11px; margin-top: 3px; }
+.arrow { margin-left: auto; font-size: 20px; color: #777; }
+footer { margin-top: 42px; text-align: center; color: var(--muted); }
+footer p { color: #444; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+footer small { font-size: 10px; line-height: 1.5; }
+@media (max-width: 380px) { .page { padding-top: 38px; } .social-link { min-height: 64px; } }
