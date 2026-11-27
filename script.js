@@ -1,6 +1,6 @@
 
 const LINKS = {
-  instagram: "",
+  instagram: "https://www.instagram.com/ulttyq_ulan_6697?bqrl=MWhxajlxa3B2a3Z6eA==",
   whatsapp: "",
   telegram: "",
   tiktok: ""
