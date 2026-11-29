@@ -1,5 +1,5 @@
 
-const LINKS = {
+cot LINKS = {
   instagram: "https://www.instagram.com/ulttyq_ulan_6697/",
   whatsapp: "https://wa.me/77073218695",
   telegram: "",
