@@ -2,7 +2,6 @@
 conts LINKS = {
   instagram: "https://www.instagram.com/ulttyq_ulan_6697/",
   whatsapp: "https://wa.me/77073218695",
-  telegram: "https://t.me/+77073218695⁠",
   tiktok: "https://www.tiktok.com/@army_foods_6697?_r=1&_t=ZS-9BoJA5wgca7"
 };
 
