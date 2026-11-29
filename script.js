@@ -6,10 +6,9 @@ const LINKS = {
 };
 
 document.querySelectorAll(".social-link[data-platform]").forEach((link) => {
-  const platform = link.dataset.platform;
-  const url = LINKS[platform];
+  const url = LINKS[link.dataset.platform];
 
-  if (url && !url.startsWith("ВСТАВЬ_")) {
+  if (url) {
     link.href = url;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
@@ -18,6 +17,5 @@ document.querySelectorAll(".social-link[data-platform]").forEach((link) => {
   } else {
     link.removeAttribute("href");
     link.setAttribute("aria-disabled", "true");
-    link.style.opacity = "0.7";
   }
 });
