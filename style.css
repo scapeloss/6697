@@ -309,5 +309,28 @@ footer p {
   .social-link b {
     flex-basis: 40px;
     width: 40px;
-  }
+  
+/* Исправление золотых иконок */
+.social-link b.brand-icon {
+  color: #e8bd43 !important;
+  background: transparent !important;
+  box-shadow: none !important;
 }
+
+.social-link b.brand-icon svg {
+  width: 36px;
+  height: 36px;
+  display: block;
+  fill: none !important;
+  stroke: #e8bd43 !important;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 6px rgba(232,189,67,.55));
+}
+
+.social-link b.brand-icon svg .filled {
+  fill: #e8bd43 !important;
+  stroke: none !important;
+}
+
